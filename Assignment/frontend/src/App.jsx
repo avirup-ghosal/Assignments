@@ -13,6 +13,11 @@ function App() {
     <div>
       {/* <PropertiesList />
       <PropertyForm /> */}
+      <div className="flex items-center justify-center bg-gray-100 py-6 shadow-md rounded-2xl">
+      <h1 className="text-2xl font-bold text-gray-800">
+    Mini Property Listing Dashboard
+      </h1>
+    </div>
       <SearchBar />
 
     </div>
