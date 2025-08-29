@@ -1,0 +1,78 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  max-width: 280px;
+  margin: 15px auto;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.card-desc {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.card-details {
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.card-details span {
+  font-weight: 600;
+  color: #222;
+}
+
+.card-div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  justify-items: center;
+}
+.page-number {
+  display: flex;
+  padding: 2px;
+}
+.item-list {
+  display: flex;
+  flex-wrap: wrap;      
+  gap: 16px;            
+  justify-content: flex-start; 
+  padding: 16px;
+}
+.item {
+  border: 1px solid black;
+  text-align: left;
+  padding: 5px;
+}
+.input-box {
+  width: 425px;
+  height: 20px;
+}
+.item:hover {
+  background-color: blanchedalmond;
+  cursor: pointer;
+}
+.file-folder {
+  text-align: left;
+  padding-left: 15px;
+}
